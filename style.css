@@ -1,0 +1,508 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+body{
+    padding: 50px 100px;
+    background-color: rgb(23, 23, 31);
+    color: white;
+    font-family: Poppins;
+}
+
+.menu-btn{
+    display: none;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+}
+
+nav a{
+    text-decoration: none;
+    border-bottom: 1px solid white;
+    color: white;
+}
+
+/* SECTION1 */
+
+.section1{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    padding-bottom: 500px;
+}
+
+.section1 h1{
+    font-family: "Archivo Black", sans-serif;
+    font-weight: bolder;
+    font-size: 10rem;
+}
+
+.visual{
+    font-family: "BenchNine", sans-serif;
+    font-weight: 100;
+}
+
+.msg1{
+    position: absolute;
+    top: 10%;
+    left: 70%;
+}
+
+.msg2{
+    position: absolute;
+    top: 40%;
+    left: 8%;
+}
+
+.msg3{
+    position: absolute;
+    top: 43%;
+    left: 78%;
+}
+
+.fa-paper-plane {
+  transform: scaleX(-1);
+  margin-top: -8px;
+  margin-left: -8px;
+  z-index: 2;
+  position: absolute;
+}
+
+.msg-box{
+    padding: 10px 15px;
+    border-radius: 40px;
+    width: fit-content;
+    position: relative;
+    z-index: 1;
+}
+
+.person{
+    position: absolute;
+    top: 500px;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    opacity: 0.9;
+}
+
+.person img{
+    width: 800px;
+}
+
+.img-overlay-content{
+    position: absolute;
+    top: 700px;
+    left: 45%;
+    transform: translate(-50px,-50px);
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.content h5{
+    text-align: center;
+    font-weight: 100;
+    text-transform: uppercase;
+    font-size: 10px;
+}
+
+.bold{
+    font-family: "Archivo Black", sans-serif;
+    font-weight: bolder;
+    font-size: 40px;
+}
+
+/* SECTION1 */
+
+/* SECTION2 */
+
+.section2{
+   position: relative;
+   padding: 200px 0px 300px 0px;
+}
+
+.section2-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 25px;
+}
+
+.color-change{
+    color: rgb(254, 0, 76);
+}
+
+.section2-container .image-section{
+    position: absolute;
+    transform: translate(-50px,-50px);
+    left: 50%;
+}
+
+.section2-container img{
+    width: 300px;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.section2-container .img1{
+    transform: rotate(-20deg);
+    position: relative;
+    top: 0;
+    left: 0;
+}
+
+.section2-container .img2{
+    position: absolute;
+    transform: translate(-50px,-50px) rotate(-10deg);
+    left: 70%;
+    top: 25%;
+}
+
+.section2-container .img3{
+    position: absolute;
+    left: 100%;
+    top: 30%;
+}
+
+/* SECTION2 */
+
+/* SECTION3 */
+
+.fa-arrow-right{
+    color: white;
+    font-size: 5rem;
+    transform: rotate(45deg);
+}
+
+.section3-contents{
+    margin-left: 120px;
+    margin-top: 10px;
+}
+
+.section3-contents h6{
+    font-weight: 100;
+}
+
+.section3-contents h5{
+    font-family: "Archivo Black", sans-serif;
+    font-weight: 100;
+}
+
+/* SECTION3 */
+
+/* SECTION4 */
+
+.section4{
+    padding: 200px 0px;
+}
+
+.section4-contents{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.section4 h5{
+    font-family: "Archivo Black", sans-serif;
+}
+
+.section4 h1{
+    font-family: "Archivo Black", sans-serif;
+    font-size: 5rem;
+    color: rgba(255, 255, 255, 0.221);
+    line-height: 0.8;
+}
+
+.images-section{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.images{
+    position: relative;
+    z-index: 1;
+}
+
+.images img{
+    width: 600px;
+    height: 700px;
+    border-radius: 30px;
+    object-fit: cover;
+}
+
+.img-content{
+    bottom: 0;
+    position: absolute;
+    z-index: 2;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.img-content .text{
+    background-color: white;
+    color: black;
+    width: fit-content;
+    padding: 5px 10px;
+    border-radius: 30px;
+    font-size: 25px;
+}
+
+.img-content .icon{
+    background-color: white;
+    color: black;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+}
+
+.img-content .icon i{
+    font-size: 25px;
+    color: black;
+    transform: rotate(-45deg);
+}
+
+.less-height img{
+    height: 450px;
+    object-fit: cover;
+    object-position: bottom;
+}
+
+.images-section2{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-top: 5rem;
+}
+
+.images-section2 .images img{
+    height: 500px;
+    width: 500px;
+}
+
+.images-section2 .large-width img{
+    width: 700px;
+}
+
+/* SECTION4 */
+
+
+/* SECTION5 */
+
+.section5-contents-up{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.section5-contents-up .left,.right{
+    font-size: 25px;
+    width: 30rem;
+}
+
+.contents-up-icon i{
+    transform: rotate(140deg);
+}
+
+.section5-contents-down{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-top: 100px;
+}
+
+.section5-contents-down button{
+    background-color: transparent;
+    border: 1px solid white;
+    border-radius: 30px;
+    width: fit-content;
+    padding: 15px 25px;
+    color: white;
+    font-size: 20px;
+}
+
+/* SECTION5 */
+
+/* SECTION6 */
+
+.section6{
+    margin-top: 200px;
+}
+
+.section6-wrapper{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.section6-wrapper .section-head{
+    font-family: "Archivo Black";
+}
+
+.card {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between; 
+  align-items: center;             
+  background-color: transparent;
+  border: 1px solid white;
+  border-radius: 40px;
+  padding: 0.5rem 12rem 0.5rem 2rem;
+  margin-bottom: 20px;
+  gap: 170px;
+}
+
+.card-left {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.count {
+  color: rgb(66, 66, 241);
+  font-family: "BenchNine", sans-serif;
+  font-size: 5rem;
+  font-weight: 100;
+}
+
+.main-head {
+  font-family: "Archivo Black";
+  font-size: 3rem;
+}
+
+.content {
+  font-family: "Archivo Black";
+  line-height: 1.2;
+  text-align: left;
+}
+
+.active{
+    background-color: rgb(66, 66, 241);
+    border: none;
+}
+
+.active .count{
+    color: white;
+}
+
+/* SECTION6 */
+
+/* SECTION7 */
+
+.section7{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 150px;
+}
+
+.section7-head{
+    color: aquamarine;
+    font-weight: 700;
+}
+
+.section7 h1{
+    font-family: "Archivo Black";
+    font-size: 4.5rem;
+}
+
+.message{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    margin-top: 70px;
+}
+
+.message button{
+    background-color: transparent;
+    border: 1px solid white;
+    color: white;
+    font-size: 20px;
+    border-radius: 50px;
+    padding: 1.5rem;
+    width: 40rem;
+    font-weight: 200;
+}
+
+.contact{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 70px;
+    font-size: 25px;
+    gap: 70px;
+    font-weight: 200;
+}
+
+.contact i{
+    color: aquamarine;
+    font-size: 40px;
+}
+
+.socials-wrapper{
+    margin-top: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 100px;
+}
+
+.social{
+    font-weight: 200;
+    display: flex;
+    align-items: center;
+    gap: 80px;
+    border-top: 1px solid white;
+    padding-top: 10px;
+}
+
+.social-head{
+    font-size: 25px;
+}
+
+.social-subhead{
+    font-size: 15px;
+}
+
+.icon-bg{
+    background-color: rgb(79, 78, 78);
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.fa-brands{
+    font-size: 20px;
+}
+
+.final-text{
+    margin-top: 70px;
+    text-align: center;
+    font-weight: 200;
+    font-size: 15px;
+    width: 30rem;
+}
+
+/* SECTION7 */
+
+
+
+
+
+
